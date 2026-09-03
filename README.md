@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Modesto 👋
 
-<!--
-**Modestoio/Modestoio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student exploring Distributed Systems, Graph Computing, and high-performance C++.
 
-Here are some ideas to get you started:
+## 🔭 Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C++ fundamentals and algorithm practice
+- Distributed graph computing
+- Streaming graph partitioning
+- MPI-based distributed systems
+
+## 🛠 Tech Stack
+
+C++ · C · Python · Linux · Git · CMake · MPI
+
+## 📚 Currently Learning
+
+- Modern C++
+- Data Structures & Algorithms
+- Distributed Systems
+- Graph Computing
+- High Performance Computing
